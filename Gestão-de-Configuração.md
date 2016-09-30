@@ -19,4 +19,5 @@ Reserve um espaço que inspire você e sua equipe a serem colaboradores melhores
 Os anfitriões não podem cancelar reservas confirmadas a partir de 7 dias faltando para a data de check-in.
 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
-<iframe src="https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml?widget=true&amp;headers=false"></iframe>
+<div>
+<iframe src="https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml?widget=true&amp;headers=false"></iframe></div>
