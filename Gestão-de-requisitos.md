@@ -26,5 +26,44 @@ Os anfitriões não podem cancelar reservas confirmadas a partir de 7 dias falta
 
 ![](https://s11.postimg.org/eestnohpv/dominio.png)
 
-# 4. Rastreabilidade de requisitos
+# 4. Rastreabilidade de Requisitos
 [Matriz de Rastreabilidade](https://docs.google.com/spreadsheets/d/140MIwg3SvE4A5u4UBRClY5Ok6SgbpZuD1RQf5tzTOGY/pubhtml)
+
+# 5 Processo de Gestão de Requisitos
+
+![Processo GRE](http://image.prntscr.com/image/37661db51b4041fa979f90b1f5a4dae1.png)
+
+## Atividade 2 : Transformar Solicitação em Requisitos
+
+Nessa atividade a solicitação de um cliente é traduzida em requisitos, seguindo um checklist de Critérios de Aceitação de Requisitos.
+
+### Resultado Esperado
+
+O resultado atendido com essa atividade é “GRE 2. Os requisitos de software são aprovados utilizando critérios objetivos”.
+
+## Atividade 3 : Calcular Impacto
+
+Nessa atividade é analisado o impacto que a mudança solicitada acarretará no Plano de Projeto. Para isso é utilizado um templante de requisição de mudança de requisitos.
+
+### Resultado Esperado
+
+“GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos.” 
+
+“GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.”
+
+## Atividade 4 : Reunião de Negociação
+
+Com a etapa de calcular impacto concluída a atividade de reunião de negociação deve avaliar junto com os interessados se as alterações vão ser uteis.
+
+### Resultado Esperado
+
+“GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto” 
+
+“GPR 12. O Plano do Projeto é revisado com todos os interessados e o compromisso com ele é obtido”
+
+## Atividade 5 : Alterar Plano
+Caso as modificações discutidas na atividade Reunião de Negociação forem aceitas pelo Cliente, o Plano de Projeto deve ser alterado para contemplar as modificações requisitadas.
+
+### Resultado Esperado
+“GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos” 
+
