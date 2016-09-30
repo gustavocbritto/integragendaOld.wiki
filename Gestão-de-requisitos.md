@@ -24,5 +24,7 @@ Os anfitriões não podem cancelar reservas confirmadas a partir de 7 dias falta
 
 # 3. Diagrama de Domínio
 
+![](https://s11.postimg.org/eestnohpv/dominio.png)
+
 # 4. Rastreabilidade de requisitos
 [Matriz de Rastreabilidade](https://docs.google.com/spreadsheets/d/140MIwg3SvE4A5u4UBRClY5Ok6SgbpZuD1RQf5tzTOGY/pubhtml)
