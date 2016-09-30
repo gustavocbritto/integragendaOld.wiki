@@ -1,9 +1,7 @@
-Diagramas para exemplificar a solução: pode ser utilizado a linguagem UML.
-Personas: descrever os personas
-Definição da arquitetura de software (e.g., arquitetura de camadas): justificar a decisão
-Descrição da tecnologia utiliza: Linguagem, frameworks, servidores de aplicação, banco de dados, etc;
-Telas do sistema: explicações detalhadas do seu funcionamento e relação com as funcionalidades.
-Descrição dos padrões de projeto utilizados:  justificativa da utilização do padrão e não utilização;
+# Versionamento
+| Revisão | Data | Descrição | Responsável | Verficação | Validação |
+|:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
+|0| 30/09/2016 | Primeira versção do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
 
 # 1. Personas
 > descrever os personas
