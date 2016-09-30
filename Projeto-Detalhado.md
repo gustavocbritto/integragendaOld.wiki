@@ -40,7 +40,7 @@ Com essa arquitetura o código ficará prático para manutenção e seu entendim
 
 ## Tela Index<br>
 ![Index](http://image.prntscr.com/image/2a4428da6bf34baa9f968d7fa9406236.png)<br>
-Figura 1 - Tela Index
+Figura 1 - Tela Index<br>
 Esta será a tela principal, onde o usuário deverá inserir a cidade em que ele deseja alugar uma sala. Nessa tela o usuário será capaz de efetuar o login,fazer um novo cadastro ou visualizar o seu Perfil clicando no menu do usuário localizado no canto superior esquerdo da tela.<br>
 ![TelaIndexUsuario](http://image.prntscr.com/image/901b3ab25a68499aa7ab4c361639527f.png)<br>
 Figura 2 - Opções do usuário<br>
