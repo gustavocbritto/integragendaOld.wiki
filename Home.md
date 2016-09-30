@@ -2,7 +2,8 @@
 
 A <b>Dell'Britto Soluções</b> buscando facilitar o alugel de salas comerciais, propôs um sistema web chamado <b>Integragenda</b>, que fosse capaz de gerenciar a oferta e procura de salas para as pessoas que não possuem um escritório fixo, ou que necessitem alugar uma sala por outros motivos.
 <br>
+--------------------------
 
-| Projeto   |      Grupo      |
-|----------|:-------------:|
-| Integragenda |  Bruno Dell'Ort e Gustavo Britto |
+| Projeto        |      Grupo                       |
+|:--------------:|:--------------------------------:|
+| Integragenda   |  Bruno Dell'Ort e Gustavo Britto |
