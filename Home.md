@@ -4,6 +4,6 @@ A <b>Dell'Britto Soluções</b> buscando facilitar o alugel de salas comerciais,
 <br>
 --------------------------
 
-| Projeto        |      Grupo                       |
-|:--------------:|:--------------------------------:|
-| Integragenda   |  Bruno Dell'Ort e Gustavo Britto |
+| Projeto         |      Grupo                        |
+|:---------------:|:---------------------------------:|
+| Integragenda    |  Bruno Dell'Ort e Gustavo Britto  |
