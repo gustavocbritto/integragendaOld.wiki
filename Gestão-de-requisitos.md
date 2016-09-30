@@ -21,3 +21,7 @@ Os anfitriões não podem cancelar reservas confirmadas a partir de 7 dias falta
 # 2. Especificação dos Requisitos
 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
+
+# 3. Diagrama de Domínio
+
+# 4. Rastreabilidade de requisitos
