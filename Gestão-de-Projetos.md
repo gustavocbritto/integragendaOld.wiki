@@ -12,4 +12,7 @@ Para isso temos a data início e fim de cada sprint e uma coluna mostrando o que
 ![](http://image.prntscr.com/image/d86d27c14c4449228dda15b2fd7c3329.png)
 ![](http://image.prntscr.com/image/b10efa388ecc428b9aac8a2407b432f0.png)
 
+A seguir apresentamos nossos sprints e product backlog para o projeto:
+
 [Sprints/product backlog e Burndown](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
+#####*Atentar-se para todas as abas*
