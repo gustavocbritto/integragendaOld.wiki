@@ -8,7 +8,7 @@
 
 No projeto integragenda foi definido 2 semanas para cada sprint, sendo os 5 primeiros dedicados ao Front e os 5 últimos para o Back end.
 
-![](http://image.prntscr.com/image/ace2e2593a864155941cdb44c55946d9.png)
+![](http://image.prntscr.com/image/971484cf70894dc39565cbc110c9d58f.png)
 
 ## Product Backlog
 
