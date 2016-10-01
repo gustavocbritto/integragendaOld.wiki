@@ -34,10 +34,10 @@ Tabela 1 – Itens de Configuração do Projeto
 
 ### 2.1.2  Nomenclatura dos Itens de Configuração
 Todos os itens de configuração com exceção dos itens referente ao ambiente de desenvolvimento serão identificados por rótulos de identificação únicos conforme a nomenclatura definida a seguir:<br>
-Documentos: Integragenda_[CODIGO]_[REVISAO]<br>
-O codigo do documento será o minemonico, composto obrigatoriamente por 3 letras, do nome do documento. Por exemplo:
+**Documentos:** Integragenda_[**CODIGO**]_[**REVISAO**]<br>
+O **codigo** do documento será o minemonico, composto obrigatoriamente por 3 letras, do nome do documento. Por exemplo:
 Gestão de Requisitos será GRQ.<br>
-A revisão será a seguinte nomeclatura: REV[Numero], sendo o numero representando a versão atual do documento.
+A **revisão** será a seguinte nomeclatura: REV[Numero], sendo o numero representando a versão atual do documento.
 ## 2.2 Local de Armazenamento
 Para o armazenamento dos codigo-fonte assim como os documentos do projeto, será usado a ferramenta GitHub.
 A documentação será armazenada na WIKI do GitHub e o código-fonte em seu repositorio principal.
