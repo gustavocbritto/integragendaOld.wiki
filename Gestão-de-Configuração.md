@@ -33,10 +33,10 @@ Tabela 1 – Itens de Configuração do Projeto
 
 
 ### 2.1.2  Nomenclatura dos Itens de Configuração
-Todos os itens de configuração com exceção dos itens referente ao ambiente de desenvolvimento serão identificados por rótulos de identificação únicos conforme a nomenclatura definida a seguir:
-Documentos: Integragenda_[CODIGO]_[REVISAO]
+Todos os itens de configuração com exceção dos itens referente ao ambiente de desenvolvimento serão identificados por rótulos de identificação únicos conforme a nomenclatura definida a seguir:<br>
+Documentos: Integragenda_[CODIGO]_[REVISAO]<br>
 O codigo do documento será o minemonico, composto obrigatoriamente por 3 letras, do nome do documento. Por exemplo:
-Gestão de Requisitos será GRQ.
+Gestão de Requisitos será GRQ.<br>
 A revisão será a seguinte nomeclatura: REV[Numero], sendo o numero representando a versão atual do documento.
 ## 2.2 Local de Armazenamento
 Para o armazenamento dos codigo-fonte assim como os documentos do projeto, será usado a ferramenta GitHub.
@@ -50,7 +50,7 @@ Segue abaixo o plano de controle de configuração a ser seguido para os itens d
 Toda requisição de mudança segue o processo descrito na gerencia de requisitos, onde é adotado um processo para  eventuais mudanças no projeto.
 
 # 4 Rastreabilidade
-Para garantir o controle de impacto nas mudanças, conformidade com requisitos, casos de testes,  etc. Em relação a documentos:
+Para garantir o controle de impacto nas mudanças, conformidade com requisitos, casos de testes,  etc. Em relação a documentos:<br>
 foi adotado que em todos os documentos gerados no projeto devem possuir um campo onde será registrado toda alteração feita no documento, assim como sua versão atual, seus autores e a pessoa que verificou e validou.
 Para todos os casos de teste e procedimentos, deve ser mostrado a qual/quais requisito está sendo atendido no teste.
 Para tal registro, o autor deve montar uma matriz de rastreabilidade para que seja fácil a leitura da rastreabilidade.
