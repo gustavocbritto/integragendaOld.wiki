@@ -6,7 +6,11 @@
 # 1. Personas
 ###Persona 1
 
-![](http://image.prntscr.com/image/642da3a41d0a4df6990413fd6dc9d098.png)
+            ![](http://image.prntscr.com/image/642da3a41d0a4df6990413fd6dc9d098.png)
+
+###Persona 2
+
+            ![](http://image.prntscr.com/image/1275117a680e41a2a0072b6e56211c1d.png)
 
 # 3. Diagrama<br>
 ![Daigrama](http://image.prntscr.com/image/8821b818a0d541fbb2204753ca8b0a85.png)<br>
