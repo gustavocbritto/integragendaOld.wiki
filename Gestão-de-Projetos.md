@@ -4,6 +4,15 @@
 
 # Cronograma macro de sprints, Product backlog de histórias dos usuários e Burndown dos sprints
 
+##Cronograma Macro
+
+
+
+## Product Backlog
+
+![](http://image.prntscr.com/image/eb7b9cb0c6884f6ba85131d6e821e2cc.png)
+
+## Burndown
 Revisando um relatório de burndown de sprint, é possível rastrear quanto trabalho resta em uma lista de pendências de sprint, entender a rapidez com que a equipe concluiu as tarefas e prever quando a equipe atingirá as metas do sprint.
 Para isso temos a data início e fim de cada sprint e uma coluna mostrando o que foi feito ou está em andamento.
 
