@@ -3,28 +3,29 @@
 |:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
 |0| 01/09/2016 | Primeira versção do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
 
-
-# Introdução
+#1 Introdução
 
 Sob a perspectiva de serviços, assim como em desenvolvimento de software, a Gerência de Configuração é dividida em três sistemas principais:<br>
 <b>Sistema de controle de modificações:</b> tem a função de executar a função de controle da configuração de forma sistemática, armazenando todas as informações geradas durante o andamento das solicitações de modificação e relatando essas informações aos envolvidos, assim como estabelecido pela função de contabilização da situação da configuração.<br> 
 <b>Sistema de controle de versões:</b> permite que os itens de configuração sejam identificados, segundo estabelecido pela função de identificação da configuração e que eles evoluam de forma distribuída e concorrente, porém disciplinada. Essa característica é necessária para que diversas solicitações de modificação efetuadas na função de controle da configuração possam ser tratadas em paralelo, sem corromper o sistema de Gerência de Configuração como um todo. <br>
 <b>Sistema de gerenciamento de construção:</b> automatiza o processo de transformação dos diversos artefatos que compõem um trabalho no sistema de serviço propriamente dito, de forma aderente à função de gerenciamento de liberação e entrega. Além disso, esse sistema estrutura as baselines selecionadas para liberação, conforme necessário, para a execução da função de avaliação e revisão da configuração.<br>
 
-#2. Atividades de GCO
+
+#2 Atividades de GCO
 Atividades de controle de configuração incluem a requisição, avaliação, aprovação e implementação de mudanças em itens de configuração. Mudanças podem incluir tanto correções de erros quanto melhoramentos. O grau de formalidade necessário para o processo de controle de mudança depende da linha base afetada e do impacto da mudança na estrutura da configuração.
 Ao final de cada fase do projeto e das iterações serão geradas revisões que serão consideradas configurações-base (baseline) do projeto. Para estas revisões todos os documentos incluídos deverão estar revisados e aprovados pelos envolvidos.<br>
-## 2.1. Identificação de Configuração
+## 2.1 Identificação de Configuração
 Serão estabelecidas configurações-base para o controle dos artefatos e de suas modificações. Estas configurações estarão em sincronismo com os marcos de avaliação do projeto, que deverão ser definidos no cronograma do plano de gerência de projeto.
-### 2.1.1.  Itens de Configuração
-Esta seção define os itens de configuração a serem controlados com suas respectivas dependências e permissões de acesso.<br>
+### 2.1.1  Itens de Configuração
+
+Esta seção define os itens de configuração a serem controlados com suas respectivas dependências e permissões de acesso.
 | Item | Dependência | Permissões de acesso |
 |:-----:|:---------:|:------------------:|
-|Plano Projeto| GitHub | Gerência     |
-Plano de Teste | GitHub |Analistas de teste|
-|Plano de Qualidade | GitHub | Quality Team |
-| Codigo-Fonte | GitHub |Analista |
-<br>Tabela 1 – Itens de Configuração do Projeto
+| Plano Projeto| GitHub | Gerência |
+| Plano de Teste | GitHub | Analistas de teste|
+| Plano de Qualidade | GitHub | Quality Team |
+| Codigo-Fonte | GitHub | Analista |
+Tabela 1 – Itens de Configuração do Projeto
 
 
 ### 2.1.2.  Nomenclatura dos Itens de Configuração
@@ -33,15 +34,15 @@ Documentos: TrenseTrilhos_[CODIGO]_[REVISAO]
 O codigo do documento será o minemonico, composto obrigatoriamente por 3 letras, do nome do documento. Por exemplo:
 Plano de teste será PDT.
 A revisão será a seguinte nomeclatura: REV[Numero], sendo o numero representando a versão atual do documento.
-## 2.2. Local de Armazenamento
+## 2.2 Local de Armazenamento
 Para o armazenamento dos codigo-fonte assim como os documentos do projeto, será usado a ferramenta GitHub.
 Sendo separado pela pasta Documentos, para os documentos do projeto, e desenvolvimento, para os arquivos do codigo-fonte.
-### 2.2.1.  Geração da Baseline
+### 2.2.1  Geração da Baseline
 A baseline deverá ser gerada à conclusão de cada ciclo do projeto, ou em marcos pré-estabelecidos no plano do projeto. A alteração em algum item que já tenha sido armazenado em uma baseline, deverá ser submetida ao controle de mudanças.
 # 3. Controle de Mudanças
 Após o estabelecimento de uma configuração base, os artefatos que a compõem e não fazem parte da iteração vigente, necessitarão de um procedimento formalizado para serem alterados.
 Segue abaixo o plano de controle de configuração a ser seguido para os itens de configuração que compõem uma configuração-base.
-## 3.1. Requisição de mudanças
+## 3.1 Requisição de mudanças
 Toda requisição de mudança segue o processo descrito na gerencia de requisitos, onde é adotado um processo para  eventuais mudanças no projeto.
 
 # 4 Rastreabilidade
