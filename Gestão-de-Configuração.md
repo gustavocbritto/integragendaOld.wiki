@@ -55,3 +55,6 @@ Para garantir o controle de impacto nas mudanças, conformidade com requisitos, 
 * Para todos os casos de teste e procedimentos, deve ser mostrado a qual/quais requisito está sendo atendido no teste.
 
 Para tal registro, o autor deve montar uma matriz de rastreabilidade para que seja fácil a leitura da rastreabilidade.
+
+# 5 Arquitetura
+As ferramentas utilizadas está descrito  em [6. Tecnologias Utilizadas](https://github.com/gustavocbritto/integragenda/wiki/Projeto-detalhado#6-tecnologias-utilizadas) do documento do projeto detalhado.
