@@ -35,10 +35,16 @@ A arquitetura MVC divide bem os elementos do modelo, controle e visão. Tornando
 
 | Tecnologia | Descrição |
 |:----------:|:---------:|
-|HTML5| Linguagem para estruturação e apresentação de conteúdo para a World Wide Web.|
-|CSS | linguagem de folhas de estilo utilizada para definir a apresentação de documentos escritos em uma linguagem de marcação, como HTML ou XML. O seu principal benefício é a separação entre o formato e o conteúdo de um documento.|
-|JSF| É especificação Java para a construção de interfaces de usuário baseadas em componentes para aplicações web.|
-|SQLite| É uma biblioteca em linguagem C que implementa um banco de dados SQL embutido|
+|HTML5| É uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web.|
+|CSS | É uma linguagem de folhas de estilo utilizada para definir a apresentação de documentos escritos em uma linguagem de marcação, como HTML ou XML. O seu principal benefício é a separação entre o formato e o conteúdo de um documento.|
+|Java| Linguagem de Programação |
+|JSF| É uma especificação Java para a construção de interfaces de usuário baseadas em componentes para aplicações web.|
+|SQLite| É uma biblioteca em linguagem C que implementa um banco de dados SQL embutido.|
+|GitHub| Plataforma web para gerenciar o controle de versão de arquivos.|
+|Slack| É uma plataforma web que integra varias outras plataformas. |
+|Travis| É uma plataforma que compila seu codigo e informa se deu erro |
+|Taiga| É uma plataforma web para gerenciar os sprints de um projeto |
+|Cucumber| É um framework para teste de software |
 
 # 7. Telas do Sistema
 
