@@ -7,6 +7,6 @@ Burn down dos sprints: acompanhamento dos sprints.
 
 ![](http://image.prntscr.com/image/b989cba9766044f081741d846e5fd240.png)
 
-# Cronograma macro de sprints, Product backlog de histórias dos usuários e Burn down dos sprints
+# Cronograma macro de sprints, Product backlog de histórias dos usuários e Burndown dos sprints
 
 [Sprints/product backlog e Burn down](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
