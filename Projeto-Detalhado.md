@@ -6,13 +6,17 @@
 # 1. Personas
 > descrever os personas
 
-# 3. Diagrama
-Nesse capitulo é apresentado nosso diagrama através da linguagem UML para exemplificar a solução.
-
->> Aqui vem Nosso diagrama com os padroes
+# 3. Diagrama<br>
+![Daigrama](http://image.prntscr.com/image/8821b818a0d541fbb2204753ca8b0a85.png)<br>
+Figura 1. Diagrama do Projeto
 
 # 4. Padrões de Projeto
->  justificativa da utilização do padrão e não utilização;
+
+O Padrão de observer será utilizado para que a pessoas que alugou a sala, saiba quando e quem confirmou presença no evento.<br>
+
+O padrão Singleton será usado na classe de controle para que ele somente ele gerencie as atividades do sistema.<br>
+
+O padrão Comando é utilizado para as requisições do usuário. Nele irá ser enviado o usuário que fez a requisição e acordo com o tipo do comando, o sistema saberá o que o usuárioquer.<br>
 
 # 5. Arquitetura
 Nessa seção será mostrada a arquitetura utilizada no sistema.<br>
