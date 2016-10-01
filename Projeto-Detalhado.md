@@ -25,7 +25,7 @@ O responsável por receber todas as requisições do usuário. Seus métodos cha
 ### View : 
 É a camada de interação com o usuário. Ela apenas faz a  exibição dos dados.
 
-Com essa arquitetura o código ficará prático para manutenção e seu entendimento.
+A arquitetura MVC divide bem os elementos do modelo, controle e visão. Tornando a manutenção do projeto mais fácil. Além de melhorar seu entendimento.
 
 # 6. Tecnologias Utilizadas
 
