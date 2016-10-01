@@ -11,11 +11,11 @@ Nesse capitulo é apresentado nosso diagrama através da linguagem UML para exem
 
 >> Aqui vem Nosso diagrama com os padroes
 
-# 4. Descrição dos padrões de projeto utilizados
+# 4. Padrões de Projeto
 >  justificativa da utilização do padrão e não utilização;
 
 # 5. Arquitetura
-Nessa seção será mostrada a arquitetura utilizada no sistema.
+Nessa seção será mostrada a arquitetura utilizada no sistema.<br>
 A arquitetura que melhor atende as necessidades do projeto é a MVC ( Model View Controller ).<br>
 ![MVC](http://image.prntscr.com/image/49314e3495a3409b991e2938bb32410c.png)
 ### Model:
@@ -31,10 +31,10 @@ A arquitetura MVC divide bem os elementos do modelo, controle e visão. Tornando
 
 | Tecnologia | Descrição |
 |:----------:|:---------:|
-|JSF| Descricao |
-|JSF| Descricao |
-|JSF| Descricao |
-> Descrição da tecnologia utiliza: Linguagem, frameworks, servidores de aplicação, banco de dados, etc;
+|HTML5| Linguagem para estruturação e apresentação de conteúdo para a World Wide Web.|
+|CSS | linguagem de folhas de estilo utilizada para definir a apresentação de documentos escritos em uma linguagem de marcação, como HTML ou XML. O seu principal benefício é a separação entre o formato e o conteúdo de um documento.|
+|JSF| É especificação Java para a construção de interfaces de usuário baseadas em componentes para aplicações web.|
+|SQLite| É uma biblioteca em linguagem C que implementa um banco de dados SQL embutido|
 
 # 7. Telas do Sistema
 
