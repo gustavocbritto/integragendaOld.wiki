@@ -4,15 +4,20 @@
 |0| 30/09/2016 | Primeira versção do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
 
 # 1. Personas
-###Persona 1
+
+###Persona 1 -> Locador
+
+![](http://image.prntscr.com/image/895c19ecb9b645d7ac25e958f8de8095.png)
+
+###Persona 2 -> Locador
 
 ![](http://image.prntscr.com/image/642da3a41d0a4df6990413fd6dc9d098.png)
 
-###Persona 2
+###Persona 3 -> Locatário
 
 ![](http://image.prntscr.com/image/1275117a680e41a2a0072b6e56211c1d.png)
 
-###Persona 3
+###Persona 4 -> Locatário
 
 ![](http://image.prntscr.com/image/7c9f9b4776a7494ba65f071b3492ce2d.png)
 
