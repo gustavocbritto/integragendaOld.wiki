@@ -59,5 +59,5 @@ Para tal registro, o autor deve montar uma matriz de rastreabilidade para que se
 # 5 Arquitetura
 As ferramentas utilizadas está descrito  em [6. Tecnologias Utilizadas](https://github.com/gustavocbritto/integragenda/wiki/Projeto-detalhado#6-tecnologias-utilizadas) do documento do projeto detalhado.
 
-Essas ferramentas serão usadas para auxiliar as atividades do projeto. O GitHub será a principal ferramenta utilizada pelo projeto, onde será armazenado os documentos e código-fonte do projeto, o Travis deverá rodar os testes e compilar o código.
+Essas ferramentas serão usadas para auxiliar as atividades do projeto. O GitHub será a principal ferramenta utilizada pelo projeto, onde será armazenado os documentos e código-fonte do projeto, o Travis deverá rodar os testes e compilar o código.<br>
 Para integrar o uso de todas as plataformas utilizada no projeto será utilizado o Slack, onde é notificado todas as alterações/notificações das outras ferramentas em um só lugar.
