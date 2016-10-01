@@ -34,7 +34,7 @@ A arquitetura MVC divide bem os elementos do modelo, controle e visão. Tornando
 # 6. Tecnologias Utilizadas
 
 | Tecnologia | Descrição |
-|:----------:|:---------:|
+|:----------:|:---------|
 |HTML5| É uma linguagem para estruturação e apresentação de conteúdo para a World Wide Web.|
 |CSS | É uma linguagem de folhas de estilo utilizada para definir a apresentação de documentos escritos em uma linguagem de marcação, como HTML ou XML. O seu principal benefício é a separação entre o formato e o conteúdo de um documento.|
 |Java| Linguagem de Programação |
