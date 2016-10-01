@@ -20,5 +20,5 @@ Para isso temos a data início e fim de cada sprint e uma coluna mostrando o que
 
 A seguir apresentamos nossos sprints e product backlog para o projeto:
 
-[Sprints/product backlog e Burndown](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
+[Sprints/product backlog](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
 #####*Atentar-se para todas as abas*
