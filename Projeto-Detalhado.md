@@ -12,11 +12,11 @@ Figura 1. Diagrama do Projeto
 
 # 4. Padrões de Projeto
 
-O Padrão de observer será utilizado para que a pessoas que alugou a sala, saiba quando e quem confirmou presença no evento.<br>
+O Padrão <b>observer</b> será utilizado para que a pessoas que alugou a sala, saiba quando e quem confirmou presença no evento.<br>
 
-O padrão Singleton será usado na classe de controle para que ele somente ele gerencie as atividades do sistema.<br>
+O padrão <b>Singleton</b> será usado na classe de controle para que ele, e somente ele, gerencie as atividades do sistema.<br>
 
-O padrão Comando é utilizado para as requisições do usuário. Nele irá ser enviado o usuário que fez a requisição e acordo com o tipo do comando, o sistema saberá o que o usuárioquer.<br>
+O padrão <b>Comando</b> é utilizado para as requisições do usuário. Nele irá ser enviado o usuário que fez a requisição e acordo com o tipo do comando, o sistema saberá o que o usuárioquer.<br>
 
 # 5. Arquitetura
 Nessa seção será mostrada a arquitetura utilizada no sistema.<br>
