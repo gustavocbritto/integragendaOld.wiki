@@ -53,4 +53,5 @@ Toda requisição de mudança segue o processo descrito na gerencia de requisito
 Para garantir o controle de impacto nas mudanças, conformidade com requisitos, casos de testes,  etc. Em relação a documentos:<br>
 * Foi adotado que em todos os documentos gerados no projeto devem possuir um campo onde será registrado toda alteração feita no documento, assim como sua versão atual, seus autores e a pessoa que verificou e validou.
 * Para todos os casos de teste e procedimentos, deve ser mostrado a qual/quais requisito está sendo atendido no teste.
+
 Para tal registro, o autor deve montar uma matriz de rastreabilidade para que seja fácil a leitura da rastreabilidade.
