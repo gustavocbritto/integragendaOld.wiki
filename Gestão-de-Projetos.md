@@ -7,7 +7,6 @@
 Revisando um relatório de burndown de sprint, é possível rastrear quanto trabalho resta em uma lista de pendências de sprint, entender a rapidez com que a equipe concluiu as tarefas e prever quando a equipe atingirá as metas do sprint.
 Para isso temos a data início e fim de cada sprint e uma coluna mostrando o que foi feito ou está em andamento.
 
-###Exemplos:
 ![](http://image.prntscr.com/image/1c055e6d4bf14dd49e43802801395536.png)
 
 A seguir apresentamos nossos sprints e product backlog para o projeto:
