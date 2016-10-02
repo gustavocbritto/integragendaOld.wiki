@@ -2,6 +2,24 @@
 | Revisão | Data | Descrição | Responsável | Verficação | Validação |
 |:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
 |0| 30/09/2016 | Primeira versção do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
+
+
+# Objetivo
+O propósito do processo Gerência de Requisitos é gerenciar os requisitos do
+produto e dos componentes do produto do projeto e identificar inconsistências entre
+os requisitos, os planos do projeto e os produtos de trabalho do projeto.
+### Resultados esperados:
+* GRE 1. O entendimento dos requisitos é obtido junto aos fornecedores
+de requisitos;
+* GRE 2. Os requisitos são avaliados com base em critérios objetivos e um
+comprometimento da equipe técnica com estes requisitos é obtido;
+* GRE 3. A rastreabilidade bidirecional entre os requisitos e os produtos de
+trabalho é estabelecida e mantida;
+* GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas
+visando identificar e corrigir inconsistências em relação aos requisitos;
+* GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.
+
+
 #1. Apresentação
 ## Motivação:
 Com a crise muitas salas estão vazias, e nem podia ser diferente, já que o custo para manter uma sala e/ou escritório funcionando em centros comerciais, ruas e grandes avenidas são altos. O Integragenda é um serviço online para as pessoas anunciarem, descobrirem e reservarem salas de reuniões comerciais. Para este contexto temos dois tipos de usuários, o Locador e o Locatário. O Locador é aquela pessoa que precisa de marcar reuniões mais formais e não tem uma sala disponível para isso, pois para manter uma sala comercial na maioria dos casos é muito custoso, ou ele possuí uma sala comercial mas está viajando para outro estado para realizar uma reunião. O Locatário é a pessoa que possui uma sala comercial em condições aceitáveis, mas que infelizmente não está conseguindo alugar, e por esse motivo a sala fica parada, sem render lucro. Resolvemos então criar um ambiente online para esse público específico.
