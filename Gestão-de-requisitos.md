@@ -23,8 +23,10 @@ Reserve um espaço que inspire você e sua equipe a serem colaboradores melhores
 Os anfitriões não podem cancelar reservas confirmadas a partir de 7 dias faltando para a data de check-in.
 
 # 2. Especificação dos Requisitos
-
-[Product Backlog](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
+![Backlog](http://image.prntscr.com/image/281f8f76d4074fbc9ffdc774e4178ea4.png)
+Figura 1. Product Backlog
+[Link Imagem](http://image.prntscr.com/image/281f8f76d4074fbc9ffdc774e4178ea4.png)
+[Product Backlog Datasheet](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
 
 # 3. Diagrama de Domínio
 
