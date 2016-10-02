@@ -1,3 +1,8 @@
+# Versionamento
+| Revisão | Data | Descrição | Responsável | Verficação | Validação |
+|:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
+|0| 01/09/2016 | Primeira versção do documento, Adicionado os tópicos| Bruno Dell'Orto | Gustavo Britto | Gustavo Britto |
+
 # Project Model Canvas
 
 ![](http://image.prntscr.com/image/b989cba9766044f081741d846e5fd240.png)
