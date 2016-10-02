@@ -47,7 +47,7 @@ A baseline deverá ser gerada à conclusão de cada ciclo do projeto, ou em marc
 Após o estabelecimento de uma configuração base, os artefatos que a compõem e não fazem parte da iteração vigente, necessitarão de um procedimento formalizado para serem alterados.
 Segue abaixo o plano de controle de configuração a ser seguido para os itens de configuração que compõem uma configuração-base.
 ## 3.1 Requisição de mudanças
-Toda requisição de mudança segue o processo descrito na gerencia de requisitos, onde é adotado um processo para  eventuais mudanças no projeto.
+Toda requisição de mudança segue o processo descrito na [gerencia de requisitos](https://github.com/gustavocbritto/integragenda/wiki/Gest%C3%A3o-de-requisitos#5-processo-de-gest%C3%A3o-de-requisitos), onde é adotado um processo para  eventuais mudanças no projeto.
 
 # 4 Rastreabilidade
 Para garantir o controle de impacto nas mudanças, conformidade com requisitos, casos de testes,  etc. Em relação a documentos:<br>
