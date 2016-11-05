@@ -2,7 +2,7 @@
 | Revisão | Data | Descrição | Responsável | Verficação | Validação |
 |:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
 |0| 30/09/2016 | Primeira versão do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
-|0| 05/11/2016 | Segunda versão do documento, Adicionado a gestão de qualidade| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
+|1| 05/11/2016 | Segunda versão do documento, Adicionado a gestão de qualidade| Bruno Dell'Orto| Bruno Dell'Orto | Gustavo Britto|
 
 # Objetivo
 O propósito do processo Gerência de Requisitos é gerenciar os requisitos do
