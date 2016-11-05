@@ -1,3 +1,24 @@
+# Versionamento
+| Revisão | Data | Descrição | Responsável | Verficação | Validação |
+|:-------:|:-----------:|:---------:|:-----------:|:----------:|:---------:|
+|0| 30/09/2016 | Primeira versção do documento, Adicionado os tópicos| Gustavo Britto| Bruno Dell'Orto | Bruno Dell'Orto|
+
+
+# Objetivo
+O propósito do processo Gerência de Requisitos é gerenciar os requisitos do
+produto e dos componentes do produto do projeto e identificar inconsistências entre
+os requisitos, os planos do projeto e os produtos de trabalho do projeto.
+### Resultados esperados:
+* GRE 1. O entendimento dos requisitos é obtido junto aos fornecedores
+de requisitos;
+* GRE 2. Os requisitos são avaliados com base em critérios objetivos e um
+comprometimento da equipe técnica com estes requisitos é obtido;
+* GRE 3. A rastreabilidade bidirecional entre os requisitos e os produtos de
+trabalho é estabelecida e mantida;
+* GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas
+visando identificar e corrigir inconsistências em relação aos requisitos;
+* GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.
+
 ## *Planejamento do projeto*
 
 Para garantir a qualidade do software foi feito um planejamento do projeto listando os requisitos funcionais e criando documentos de gestão de requisitos projeto detalhado, gestao de configuração, gestão de projetos.
