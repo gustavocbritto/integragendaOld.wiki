@@ -48,7 +48,7 @@ Figura 1. Product Backlog<br>
 
 # 3. Diagrama de Domínio
 
-![](http://imgur.com/a/WJhV6)<br>
+![](http://i.imgur.com/krSosnp.png)<br>
 Figura 2 - Diagrama de Domínio
 
 # 4. Rastreabilidade de Requisitos
