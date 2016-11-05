@@ -1,11 +1,11 @@
-*Planejamento do projeto*
+# *Planejamento do projeto*
 
-*Modo de acompanhamento de resultados*
+# *Modo de acompanhamento de resultados*
 
-*Uso dos métodos e ferramentas padronizadas na organização*
+# *Uso dos métodos e ferramentas padronizadas na organização*
 
-*Revisão dos artefatos produzidos pelo processo de desenvolvimento*
+# *Revisão dos artefatos produzidos pelo processo de desenvolvimento*
 
-*Utilização de mecanismos adequados de armazenamento e recuperação de dados relativos a projetos, processos e produtos*
+# *Utilização de mecanismos adequados de armazenamento e recuperação de dados relativos a projetos, processos e produtos*
 
-*Busca de uma melhoria contínua no processo de desenvolvimento de software*
+# *Busca de uma melhoria contínua no processo de desenvolvimento de software*
