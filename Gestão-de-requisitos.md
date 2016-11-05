@@ -46,6 +46,10 @@ Figura 1. Product Backlog<br>
 [Link Imagem](http://image.prntscr.com/image/281f8f76d4074fbc9ffdc774e4178ea4.png)<br>
 [Product Backlog Datasheet](https://docs.google.com/spreadsheets/d/1qAmL-23uV6ZjrsDQBWx0WEoVcjs_SYA3ZyS-y50XQjU/pubhtml)
 
+## Mapa de Histórias
+
+![](http://i.imgur.com/undefined.png)
+
 # 3. Diagrama de Domínio
 
 ![](http://i.imgur.com/krSosnp.png)<br>
