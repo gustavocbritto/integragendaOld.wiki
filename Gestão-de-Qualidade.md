@@ -17,3 +17,7 @@ As revisões dos artefatos são feitas a cada feedback do cliente, para mantermo
 ## *Utilização de mecanismos adequados de armazenamento e recuperação de dados relativos ao projetos*
 
 Novamente é utilizado o GitHub como ferramenta para versionamento do código, para que se houver necessidade voltar alguma versão.
+
+## *MPS BR*
+
+Para garantir a qualidade dos artefatos estamos seguindo as normal da MPS BR G, com todos os documentos em tópicos listados em nossa wiki. 
