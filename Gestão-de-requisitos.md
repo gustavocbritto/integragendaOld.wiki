@@ -48,7 +48,7 @@ Figura 1. Product Backlog<br>
 
 ## Mapa de Histórias
 
-![](http://i.imgur.com/undefined.png)
+![](http://i.imgur.com/epyid45.png)
 
 # 3. Diagrama de Domínio
 
