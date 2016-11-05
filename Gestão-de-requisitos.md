@@ -48,7 +48,7 @@ Figura 1. Product Backlog<br>
 
 # 3. Diagrama de Domínio
 
-![](https://s11.postimg.org/eestnohpv/dominio.png)<br>
+![](http://imgur.com/a/WJhV6)<br>
 Figura 2 - Diagrama de Domínio
 
 # 4. Rastreabilidade de Requisitos
